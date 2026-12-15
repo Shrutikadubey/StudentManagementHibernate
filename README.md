@@ -1,5 +1,3 @@
-# StudentManagementHibernate
-
 # Student Management
 
 A Java web application for registering students and viewing student records. It uses Java Servlets and JSP for the web interface, Hibernate for persistence, and MySQL for the database.
